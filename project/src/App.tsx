@@ -16,6 +16,50 @@ function App() {
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">Professional truck customization and premium accessories installation</p>
           </div>
 
+          {/* Services Promotional Banner */}
+          <div className="bg-gradient-to-r from-gray-900 to-black text-white p-8 rounded-lg mb-16 relative overflow-hidden">
+            <div className="relative z-10">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div>
+                  <div className="mb-4">
+                    <h3 className="text-3xl font-bold mb-2">FAB</h3>
+                    <p className="text-sm text-gray-300">THEFABRICATEDAUTOBOUTIQUE</p>
+                  </div>
+                  <h4 className="text-4xl font-bold mb-4">TRUCK ACCESSORIES</h4>
+                  <p className="text-lg mb-6">
+                    Let us handle the needs for your truck. We offer a variety of services that can 
+                    get your truck show ready / work ready. Give us a call 361.541.8856
+                  </p>
+                  <div className="bg-white text-black p-4 rounded-lg inline-block">
+                    <p className="font-semibold">Located @theFAB</p>
+                    <p>9627 U.S. highway 87</p>
+                    <p>Victoria TX.</p>
+                    <p className="font-bold">361.541.8856</p>
+                  </div>
+                </div>
+                <div className="text-right">
+                  <h4 className="text-2xl font-bold mb-4 text-red-500">OUR SERVICES</h4>
+                  <ul className="text-lg space-y-2">
+                    <li>• Front/rear bumpers</li>
+                    <li>• Tires</li>
+                    <li>• Rims</li>
+                    <li>• Diesel delete</li>
+                    <li>• Lift kits</li>
+                    <li>• Side steps</li>
+                    <li>• Toolboxes</li>
+                    <li>• Tinting</li>
+                    <li>• Lighting</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div className="absolute top-0 right-0 w-1/3 h-full opacity-10">
+              <svg className="w-full h-full" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
+              </svg>
+            </div>
+          </div>
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
             <div className="bg-gray-50 p-8 rounded-lg hover:shadow-lg transition-shadow duration-300">
               <div className="text-red-600 mb-6">
@@ -54,8 +98,8 @@ function App() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-4">Performance Upgrades</h3>
-              <p className="text-gray-600">Engine tuning, exhaust systems, and performance modifications.</p>
+              <h3 className="text-xl font-semibold text-gray-900 mb-4">Diesel Delete</h3>
+              <p className="text-gray-600">Professional diesel delete services for improved performance and reliability.</p>
             </div>
 
             <div className="bg-gray-50 p-8 rounded-lg hover:shadow-lg transition-shadow duration-300">
@@ -64,8 +108,8 @@ function App() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4" />
                 </svg>
               </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-4">Suspension Work</h3>
-              <p className="text-gray-600">Custom suspension setups for improved handling and ride quality.</p>
+              <h3 className="text-xl font-semibold text-gray-900 mb-4">Tires & Rims</h3>
+              <p className="text-gray-600">Custom wheel and tire packages with professional installation and balancing.</p>
             </div>
 
             <div className="bg-gray-50 p-8 rounded-lg hover:shadow-lg transition-shadow duration-300">
@@ -74,8 +118,8 @@ function App() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-4">Custom Fabrication</h3>
-              <p className="text-gray-600">One-off custom parts and modifications tailored to your specific needs.</p>
+              <h3 className="text-xl font-semibold text-gray-900 mb-4">Toolboxes & Steps</h3>
+              <p className="text-gray-600">Professional installation of toolboxes, side steps, and functional accessories.</p>
             </div>
           </div>
 
@@ -152,39 +196,6 @@ function App() {
                 <div className="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   <h3 className="text-lg font-semibold">Precision Detail Work</h3>
                   <p className="text-sm mt-2">Clean, professional environment for quality results</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
-              <img
-                src="/corvette-3.jpg"
-                alt="Front view of customized Corvette"
-                className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center">
-                <div className="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <h3 className="text-lg font-semibold">Custom Modifications</h3>
-                  <p className="text-sm mt-2">Expert customization for any vehicle type</p>
-                </div>
-              </div>
-            </div>
-
-            {/* Add two more placeholder slots for future projects */}
-            <div className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 bg-gray-200 h-64">
-              <div className="w-full h-full bg-gradient-to-br from-gray-300 to-gray-400 flex items-center justify-center">
-                <div className="text-center">
-                  <p className="text-gray-600 font-semibold">Coming Soon</p>
-                  <p className="text-gray-500 text-sm mt-2">More project photos</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 bg-gray-200 h-64">
-              <div className="w-full h-full bg-gradient-to-br from-gray-300 to-gray-400 flex items-center justify-center">
-                <div className="text-center">
-                  <p className="text-gray-600 font-semibold">Your Project</p>
-                  <p className="text-gray-500 text-sm mt-2">Could be featured here!</p>
                 </div>
               </div>
             </div>
