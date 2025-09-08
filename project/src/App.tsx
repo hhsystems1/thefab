@@ -114,35 +114,77 @@ function App() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 bg-gray-200 h-64">
-              <div className="w-full h-full bg-gradient-to-br from-gray-300 to-gray-400 flex items-center justify-center">
-                <p className="text-gray-600 font-semibold">Project Photo 1</p>
-              </div>
+            <div className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+              <img
+                src="/lifted-truck.jpg"
+                alt="Custom lifted truck with chrome wheels"
+                className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300"
+              />
               <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center">
                 <div className="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <h3 className="text-lg font-semibold">Complete Lift Kit Installation</h3>
+                  <h3 className="text-lg font-semibold">Custom Lift Kit & Wheels</h3>
+                  <p className="text-sm mt-2">Professional lift installation with custom chrome wheels</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+              <img
+                src="/corvette-1.jpg"
+                alt="Black Corvette in professional shop"
+                className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center">
+                <div className="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <h3 className="text-lg font-semibold">Performance Vehicle Service</h3>
+                  <p className="text-sm mt-2">Professional care for high-performance vehicles</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+              <img
+                src="/corvette-2.jpg"
+                alt="Corvette detail work in clean shop environment"
+                className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center">
+                <div className="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <h3 className="text-lg font-semibold">Precision Detail Work</h3>
+                  <p className="text-sm mt-2">Clean, professional environment for quality results</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+              <img
+                src="/corvette-3.jpg"
+                alt="Front view of customized Corvette"
+                className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center">
+                <div className="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <h3 className="text-lg font-semibold">Custom Modifications</h3>
+                  <p className="text-sm mt-2">Expert customization for any vehicle type</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Add two more placeholder slots for future projects */}
+            <div className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 bg-gray-200 h-64">
+              <div className="w-full h-full bg-gradient-to-br from-gray-300 to-gray-400 flex items-center justify-center">
+                <div className="text-center">
+                  <p className="text-gray-600 font-semibold">Coming Soon</p>
+                  <p className="text-gray-500 text-sm mt-2">More project photos</p>
                 </div>
               </div>
             </div>
 
             <div className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 bg-gray-200 h-64">
               <div className="w-full h-full bg-gradient-to-br from-gray-300 to-gray-400 flex items-center justify-center">
-                <p className="text-gray-600 font-semibold">Project Photo 2</p>
-              </div>
-              <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center">
-                <div className="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <h3 className="text-lg font-semibold">Heavy Duty Bull Bar</h3>
-                </div>
-              </div>
-            </div>
-
-            <div className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 bg-gray-200 h-64">
-              <div className="w-full h-full bg-gradient-to-br from-gray-300 to-gray-400 flex items-center justify-center">
-                <p className="text-gray-600 font-semibold">Project Photo 3</p>
-              </div>
-              <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center">
-                <div className="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <h3 className="text-lg font-semibold">Custom LED Lighting</h3>
+                <div className="text-center">
+                  <p className="text-gray-600 font-semibold">Your Project</p>
+                  <p className="text-gray-500 text-sm mt-2">Could be featured here!</p>
                 </div>
               </div>
             </div>
