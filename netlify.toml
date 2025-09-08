@@ -1,10 +1,15 @@
 [build]
   base = "project"
-  publish = "project/dist"
-  command = "npm ci && npm run build"
+  publish = "dist"
+  command = "npm install && npm run build"
 
 [build.environment]
   NODE_VERSION = "18"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
 
 [[redirects]]
   from = "/*"
